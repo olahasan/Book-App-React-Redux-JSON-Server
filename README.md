@@ -68,3 +68,11 @@ The frontend will open at:
 - The Backend runs on port `3001`.
 - The Frontend runs on port `3000`.
 - Make sure both terminals remain running while using the application.
+
+## Screenshot 
+![Screenshot](./public/pic.png)
+
+
+### Author
+
+GitHub - @olahasan
