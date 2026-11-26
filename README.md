@@ -70,7 +70,7 @@ The frontend will open at:
 - Make sure both terminals remain running while using the application.
 
 ## Screenshot 
-![Screenshot](./public/pic.png)
+![Screenshot](./pic.png)
 
 
 ### Author
